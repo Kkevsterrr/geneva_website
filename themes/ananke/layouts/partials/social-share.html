@@ -1,5 +1,5 @@
 {{ $title := .Title }}
-{{ $url := printf "%s" .URL | absLangURL }}
+{{ $url := printf "%s" .Permalink | absLangURL }}
 {{ $icon_size := "32px" }}
 
 {{ if not .Params.disable_share }}
@@ -11,7 +11,7 @@
     </a>
 
     {{ $twitter_href := printf "https://twitter.com/share?url=%s&text=%s" $url $title }}
-    {{ with .Site.Social.twitter }}
+    {{ with .Site.Params.social.twitter }}
       {{ $twitter_href = printf "%s&via=%s" $twitter_href . }}
     {{ end }}
     <a href="{{ $twitter_href }}" class="twitter no-underline" aria-label="share on Twitter">

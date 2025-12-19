@@ -37,7 +37,7 @@ Around the time of Iran's parliamentary elections, reports began surfacing that 
 
 {{% markdown %}}
 
-{{< tweet 1233844197276315648 >}}
+{{< x user="Fedrani_v" id="1233844197276315648" >}}
 
 {{% /markdown %}}
 
@@ -299,7 +299,7 @@ Iran has had a greater capacity for censorship than they have exercised in the p
 
 {{< center-text >}}
 {{< shrink size="350px" >}}
-{{< tweet 1240246443895652352 >}}
+{{< x user="matinrco" id="1240246443895652352" >}}
 {{< /shrink >}}
 {{< /center-text >}}
 
